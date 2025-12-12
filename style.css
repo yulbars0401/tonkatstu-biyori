@@ -1,0 +1,549 @@
+/* =========================================
+    基本設定 (和モダン/食欲をそそるトーン)
+========================================= */
+body {
+    font-family: 'Zen Maru Gothic', 'Noto Sans JP', sans-serif; /* 和風で優しいフォント */
+    color: #333; /* 文字色：濃いグレー */
+    background-color: #F8F7F5; /* 背景色：薄いベージュ/オフホワイト */
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #B33A03; /* アクセントカラー1: 濃いオレンジ/茶色 (ソースの色) */
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #FF5722;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #4B382F; /* タイトル色：濃い茶色 */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.section-padding {
+    padding: 60px 5%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 和風デザインのセクションタイトル */
+.section-title-japanese {
+    font-size: 32px;
+    font-weight: 700;
+    padding: 5px 0;
+    border-bottom: 3px solid #FFC107; /* 揚げ物・衣の黄色 */
+    display: inline-block;
+    margin: 0 auto 40px;
+    letter-spacing: 0.1em;
+}
+
+/* =========================================
+    1. ヘッダー (PC)
+========================================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #FFF;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 a {
+    font-size: 28px;
+    font-weight: 900;
+    color: #4B382F; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* テイクアウトCTA (PC用) */
+.btn-cta-takeout {
+    background-color: #B33A03; /* ソースカラー */
+    color: #FFF;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    white-space: nowrap;
+    box-shadow: 0 3px 0 #802A02;
+    transition: all 0.2s;
+}
+.btn-cta-takeout:hover {
+    background-color: #FF5722;
+}
+
+/* =========================================
+    2. グローバルCTA (スマホ固定表示用)
+========================================= */
+.global-cta {
+    display: none; /* 初期値は非表示 */
+}
+
+/* =========================================
+    3. メインコンテンツ
+========================================= */
+
+/* 3-1. ファーストビュー */
+.hero {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    text-align: center;
+    color: #FFF;
+    background-color: rgba(0, 0, 0, 0.55); /* 黒背景を濃くして、文字を強調 */
+    padding: 40px 50px;
+    border-radius: 8px;
+    max-width: 90%;
+}
+
+.tag-line {
+    display: block;
+    font-size: 18px;
+    color: #FFC107; /* 衣の黄色 */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.hero-text h2 {
+    font-size: 44px;
+    margin-bottom: 15px;
+    color: #FFF;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #FFDAB9; 
+}
+.service-highlight {
+    font-weight: 700;
+    color: #FFC107;
+    background-color: #B33A03;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.btn-cta-large {
+    display: inline-block;
+    padding: 18px 50px;
+    background-color: #B33A03; 
+    color: #FFF;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 5px 0 #802A02;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-cta-large:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 0 #802A02;
+}
+
+/* 3-2. コンセプト */
+.concept-bg {
+    background-color: #FFFFFF;
+}
+
+.concept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.concept-item {
+    border: 1px solid #FFC107;
+    padding: 30px;
+    border-radius: 5px;
+    background-color: #FFFAF0;
+}
+
+.concept-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 900;
+    color: #B33A03;
+    margin-bottom: 5px;
+}
+
+.concept-item h4 {
+    font-size: 22px;
+    color: #4B382F;
+    border-bottom: 2px solid #FFC107;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* 3-3 & 3-4. メニュー/お弁当 */
+.menu-section, .takeout-section {
+    background-color: #F8F7F5;
+}
+
+.menu-note, .takeout-note {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    padding: 15px;
+    border: 1px dashed #B33A03;
+    background-color: #FFF;
+    line-height: 1.8;
+}
+
+.menu-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.menu-item-card {
+    background-color: #FFFFFF;
+    border: 3px solid #4B382F;
+    padding: 25px;
+    width: 400px; 
+    box-shadow: 6px 6px 0 #FFC107;
+}
+
+.menu-item-card h4 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #B33A03;
+}
+
+.item-entry, .kids-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dotted #CCC;
+    font-size: 17px;
+}
+
+.item-entry:last-of-type {
+    border-bottom: none;
+}
+
+.price {
+    font-weight: bold;
+    color: #B33A03;
+    font-size: 19px;
+}
+
+.sub-entry {
+    font-size: 14px;
+    color: #666;
+}
+
+.special {
+    background-color: #FFFDE0;
+}
+
+.limited-entry {
+    color: #FF5722;
+}
+
+/* トッピング/ドリンク */
+.topping-section {
+    text-align: center;
+    margin-top: 30px;
+}
+.topping-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+/* お子様メニュー */
+.kids-menu {
+    max-width: 500px;
+    margin: 40px auto 0;
+    padding: 20px;
+    border: 2px solid #1E90FF;
+    background-color: #E6F7FF;
+}
+
+.kids-menu h4 {
+    color: #1E90FF;
+    border-bottom: 2px solid #1E90FF;
+    padding-bottom: 5px;
+}
+
+/* テイクアウト時間テーブル */
+.takeout-time-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #4B382F;
+    text-align: center;
+    margin-top: 30px;
+}
+.takeout-time-table {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* 3-5. 店舗情報・アクセス */
+.access-section {
+    background-color: #FFFFFF;
+    border-top: 1px solid #FFC107;
+}
+
+/* --- 【情報＋地図の2列グリッド】 --- */
+.info-grid-full { 
+    display: grid;
+    /* PCでは2列表示 */
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); 
+    gap: 40px;
+    align-items: start;
+}
+
+.info-details {
+    text-align: left;
+    line-height: 2.2;
+}
+
+.tel-number {
+    font-size: 26px;
+    font-weight: bold;
+    color: #B33A03;
+}
+.tel-number a {
+    color: #B33A03;
+}
+
+.open-hours {
+    margin: 15px 0;
+    padding: 10px;
+    border: 1px solid #CCC;
+    background-color: #FFFDE0;
+}
+.open-time-main {
+    font-size: 18px;
+    font-weight: bold;
+    border-bottom: 1px dotted #B33A03;
+}
+
+.attention-note-strong {
+    font-weight: bold;
+    color: #B33A03;
+    background-color: #FFFAF0;
+    padding: 5px;
+    border-left: 5px solid #FFC107;
+    display: block; 
+    margin: 10px 0;
+}
+
+.attention-note-reserve, .attention-note-payment {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    margin-top: 10px;
+    padding: 5px;
+    border: 1px dotted #CCC;
+}
+
+.small-text.center-text {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 20px;
+}
+
+.info-details ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 5px;
+}
+.info-details li::before {
+    content: "・";
+    color: #B33A03;
+    margin-right: 5px;
+}
+
+
+/* --- 【Google Mapのスタイル】 --- */
+.google-map-container {
+    background-color: #EEE;
+    height: 450px; 
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #CCC;
+}
+.google-map-container h4 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px 0;
+    background-color: rgba(75, 56, 47, 0.9);
+    color: #FFC107;
+    font-size: 18px;
+    z-index: 10;
+}
+.google-map-container iframe {
+    position: absolute;
+    top: 40px; /* タイトルバーの高さ分下げる */
+    left: 0;
+    width: 100%;
+    height: calc(100% - 40px); /* 全高からタイトルバーの高さを引く */
+    border: none !important;
+}
+
+/* =========================================
+    4. フッター
+========================================= */
+footer {
+    padding: 20px 5%;
+    background-color: #4B382F;
+    color: #F5E8C7;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* =========================================
+    レスポンシブデザイン (スマートフォン対応)
+========================================= */
+@media (max-width: 900px) {
+    .section-title-japanese {
+        font-size: 28px;
+    }
+    
+    .menu-item-card {
+        width: 100%;
+    }
+
+    /* 2列グリッドを縦一列に */
+    .info-grid-full {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    /* フォントサイズの調整 */
+    .hero-text h2 { font-size: 34px; }
+    .hero-text p { font-size: 16px; }
+    .section-title-japanese { font-size: 26px; margin-bottom: 30px;}
+
+    /* グローバルCTAの表示 (スマホ下部固定ボタン) */
+    .global-cta {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* PC用のボタンは非表示 */
+    .btn-cta-takeout { display: none; }
+    
+    .btn-fixed-tel, .btn-fixed-menu {
+        flex: 1;
+        text-align: center;
+        padding: 15px 0;
+        font-size: 17px;
+        font-weight: bold;
+    }
+
+    .btn-fixed-tel {
+        background-color: #B33A03; 
+        color: #FFF;
+    }
+
+    .btn-fixed-menu {
+        background-color: #FFC107; 
+        color: #4B382F;
+    }
+
+    /* ヘッダーの調整 */
+    header {
+        flex-wrap: wrap;
+        padding: 10px 5%;
+        justify-content: center;
+        text-align: center;
+    }
+    nav {
+        display: none; 
+    }
+    .logo h1 {
+        width: 100%;
+    }
+
+    .hero {
+        height: 50vh;
+    }
+    .hero-text {
+        padding: 20px;
+    }
+    .btn-cta-large {
+        padding: 15px 40px;
+        font-size: 17px;
+    }
+    
+    .menu-item-card {
+        padding: 15px;
+    }
+    .takeout-time-table {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
